@@ -5,7 +5,7 @@ public class DynamicArray {
     public DynamicArray(int count) {
         arr = new int[count];
     } //Konstruktor z możliwością ustalenia pojemności tablicy
-    public DynamicArray(){arr = new int[2]}; //Bazowy konstruktor, z pojemnością 2
+    public DynamicArray(){arr = new int[2];} //Bazowy konstruktor, z pojemnością 2
 
     public void resize(){
         int[] tempArray=new int[arr.length * 2]; //Tworzenie nowej tymczasowej tablicy, która jest dwa razy większa od poprzedniej
