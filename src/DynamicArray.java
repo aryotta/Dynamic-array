@@ -1,8 +1,9 @@
 public class DynamicArray {
-    private int size[];
+    private int[] arr;
     static private int count;
 
-    public DynamicArray(int[] size) {
-        this.size = size;
+    public DynamicArray(int count) {
+        arr = new int[count];
     }
+
 }
