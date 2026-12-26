@@ -1,1 +1,1 @@
-Własna implementacja Dynamic Array w Javie
+Branch dla testowania projektowania
