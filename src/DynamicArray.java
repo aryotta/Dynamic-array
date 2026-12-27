@@ -5,5 +5,13 @@ public class DynamicArray {
     public DynamicArray(int count) {
         arr = new int[count];
     }
-
+    
+    public void print() 
+    {
+        for (int i = 0; i < arr.length; i++)
+            {
+                System.out.println(arr[i] + " ");
+            }
+        System.out.println();
+    }
 }
